@@ -10,7 +10,8 @@ Ce wiki a pour objectif de détailler la fonction Javascript (jQuery) de cryptag
 Note: la version Js(jQuery) de l'API est instable, préférez la version PHP également dans le fichier zip ou vérifiez les résultats obtenus.  
 ## Crypter une chaîne de caractère avec guillermin_hash()
 Après avoir inclus le fichier js(jQuery) de la fonction appelez la fonction comme suit 
-``    guillermin_hash(string $string, function(result){
+
+    guillermin_hash(string $string, function(result){
         //your code here
      });
 >$string = chaîne de caractère à crypter
@@ -19,6 +20,7 @@ result = résultat du cryptage
 ## Décrypter une chaîne de caractère avec guillermin_dehash()
 Après avoir crypter une chaîne avec guillermin_hash, utilisez cette fonction pour décrypter la chaine.  
 !!! Important : ne mofifiez JAMAIS la chaine cryptée. N'enlevez aucun caractère même les espaces et n'en rajoutez aucun.  
+
     guillermin_dehash(string $string[,boolean $new_line], function(result){
         //your code here
     });
