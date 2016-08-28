@@ -1,4 +1,4 @@
-# Welcome to the guillermin_hash wiki
+# Version Js (jQuery)
 Ce wiki a pour objectif de détailler la fonction Javascript (jQuery) de cryptage et de décryptage guillermin_hash() et guillermin_dehash().
 ##Installer l'API Js(jQuery)
 1 Téléchargez le fichier zip de la fonction sur Github  
