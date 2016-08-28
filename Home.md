@@ -10,7 +10,7 @@ Ce wiki a pour objectif de détailler la fonction Javascript (jQuery) de cryptag
 Note: la version Js(jQuery) de l'API est instable, préférez la version PHP également dans le fichier zip ou vérifiez les résultats obtenus.  
 ## Crypter une chaîne de caractère avec guillermin_hash()
 Après avoir inclus le fichier js(jQuery) de la fonction appelez la fonction comme suit 
-    guillermin_hash(string $string, function(result){
+``    guillermin_hash(string $string, function(result){
         //your code here
      });
 >$string = chaîne de caractère à crypter
