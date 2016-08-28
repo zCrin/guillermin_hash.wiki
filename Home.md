@@ -14,7 +14,7 @@ Après avoir inclus le fichier js(jQuery) de la fonction appelez la fonction com
     guillermin_hash(string $string, function(result){
         //your code here
      });
->$string = chaîne de caractère à crypter
+>$string = chaîne de caractère à crypter  
 result = résultat du cryptage
 
 ## Décrypter une chaîne de caractère avec guillermin_dehash()
@@ -24,8 +24,8 @@ Après avoir crypter une chaîne avec guillermin_hash, utilisez cette fonction p
     guillermin_dehash(string $string[,boolean $new_line], function(result){
         //your code here
     });
->$string = chaîne NON MODIFIÉE à décrypter
-$new_line = retour à la ligne sous forme <br /> (false), \n(true)
+>$string = chaîne NON MODIFIÉE à décrypter  
+$new_line = retour à la ligne sous forme <br /> (false), \n(true)  
 result = résultat du décryptage
 
 Voilà vous pouvez utiliser la fonction
