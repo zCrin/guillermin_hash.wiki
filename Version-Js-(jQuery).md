@@ -1,6 +1,6 @@
 Ce wiki a pour objectif de détailler la fonction Javascript (jQuery) de cryptage et de décryptage guillermin_hash() et guillermin_dehash().
 
-##Installer l'API Js(jQuery)
+## Installer l'API Js(jQuery)
 
 1 Téléchargez le fichier zip de la fonction sur Github  
 2 Extraire les fichiers guillermin-hash.api.js, emoji.css et emoji.png  
@@ -26,7 +26,7 @@ Après avoir crypter une chaîne avec guillermin_hash, utilisez cette fonction p
         //your code here
     });
 >$string = chaîne NON MODIFIÉE à décrypter  
-$new_line = retour à la ligne sous forme `<br />` (false), \n(true)  
+$new_line = retour à la ligne sous forme `<br />` (false), `\n` (true)  
 result = résultat du décryptage
 
 Voilà vous pouvez utiliser la fonction
